@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorpresa Galaxi 🍄✨</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <p class="tag">Para mi persona favorita 💖</p>
+      <h1>Misiones Galaxi</h1>
+      <p id="intro" class="muted">
+        Completa estas mini-misiones para descubrir tu sorpresa.
+      </p>
+
+      <section id="step-1" class="step active">
+        <h2>Paso 1: Código secreto</h2>
+        <p>Tip: nuestro personaje favorito dice: “¡It’s-a me, ___!”</p>
+        <input id="codeInput" type="text" placeholder="Escribe el código..." autocomplete="off" />
+        <button data-action="check-code">Verificar</button>
+        <p class="feedback" id="codeFeedback"></p>
+      </section>
+
+      <section id="step-2" class="step">
+        <h2>Paso 2: Elige una estrella</h2>
+        <p>¿Cuál te llevaría a la mejor aventura conmigo?</p>
+        <div class="stars">
+          <button class="star" data-star="1">⭐</button>
+          <button class="star" data-star="2">⭐</button>
+          <button class="star" data-star="3">⭐</button>
+        </div>
+        <p class="feedback" id="starFeedback"></p>
+      </section>
+
+      <section id="step-3" class="step">
+        <h2>Paso 3: Promesa</h2>
+        <p>Presiona solo si aceptas pasar una noche bonita conmigo 🍿</p>
+        <button data-action="final">Acepto la misión</button>
+      </section>
+
+      <section id="final" class="step final">
+        <h2>¡Sorpresa desbloqueada! 🎉</h2>
+        <p>
+          Tengo entradas para ver <strong>Mario: Galaxi</strong> contigo.
+          Esta es la captura:
+        </p>
+        <figure class="ticket-shot">
+          <img
+            src="https://images.unsplash.com/photo-1489599512217-7f379f2d6d5f?auto=format&fit=crop&w=1200&q=80"
+            alt="Captura de entradas de cine"
+          />
+          <figcaption>Fecha: este finde • Asientos juntos 💺💺</figcaption>
+        </figure>
+        <button data-action="restart" class="ghost">Repetir sorpresa</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
